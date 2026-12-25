@@ -1,0 +1,6 @@
+{
+    "paths": {
+        "image_dir": "E:\\Project_AI\\Workspace\\my-project\\src\\my_project\\digit_images",
+        "model_path": "E:\\Project_AI\\Workspace\\my-project\\src\\my_project\\qynet.pth"
+    }
+}

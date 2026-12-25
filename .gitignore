@@ -1,0 +1,21 @@
+# Python 运行产物
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# 虚拟环境（体积大，克隆后用 uv sync 重建）
+.venv/
+
+# 下载的 MNIST 原始数据（用 download_mnist_digits.py 重新下载）
+mnist_data/
+
+# 训练生成的模型参数（用 main.py 重新训练生成）
+*.pth
+
+# 编辑器 / 系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

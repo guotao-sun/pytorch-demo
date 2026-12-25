@@ -1,0 +1,13 @@
+{
+    "paths": {
+        "data_root": "E:\\Project_AI\\Workspace\\my-project\\src\\my_project\\mnist_data",
+        "output_dir": "E:\\Project_AI\\Workspace\\my-project\\src\\my_project\\digit_images"
+    },
+    "download": {
+        "train": true
+    },
+    "export": {
+        "samples_per_digit": 1,
+        "scale": 10
+    }
+}
